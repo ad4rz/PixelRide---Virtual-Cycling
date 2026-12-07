@@ -1,35 +1,28 @@
-; Pixel Ride - projekt Godot 4.x
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
 config_version=5
 
 [application]
 
-config/name="Pixel Ride"
-config/description="Prosta gra/aplikacja do jazdy na trenazerze (BLE/FTMS, ERG, edytor treningow)"
-run/main_scene="res://scenes/menu/menu.tscn"
-config/features=PackedStringArray("4.5", "GL Compatibility")
-
-[autoload]
-
-Settings="*res://scripts/data/settings.gd"
-Storage="*res://scripts/data/storage.gd"
-App="*res://scripts/data/app.gd"
-Audio="*res://scenes/audio/audio.tscn"
-Trainer="*res://scripts/trainer/trainer_hub.gd"
-
-[gui]
-
-theme/custom="res://assets/ui/theme.tres"
+config/name="PixelRide"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://icon.svg"
 
 [display]
 
-window/size/viewport_width=1280
-window/size/viewport_height=720
 window/stretch/mode="canvas_items"
-window/stretch/aspect="keep"
+window/stretch/aspect="expand"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
 
 [rendering]
 
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
-textures/canvas_textures/default_texture_filter=0
-environment/defaults/default_clear_color=Color(0.07, 0.08, 0.12, 1)
+rendering_device/driver.windows="d3d12"
