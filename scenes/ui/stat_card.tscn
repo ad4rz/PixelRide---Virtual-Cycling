@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/stat_card.gd" id="1"]
+
+[node name="StatCard" type="PanelContainer"]
+custom_minimum_size = Vector2(200, 90)
+script = ExtResource("1")
+
+[node name="Box" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Caption" type="Label" parent="Box"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.54, 0.58, 0.72, 1.0)
+unique_name_in_owner = true
+
+[node name="Value" type="Label" parent="Box"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 30
+unique_name_in_owner = true

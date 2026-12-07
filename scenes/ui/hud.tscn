@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud_stat.tscn" id="2"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/speed.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/power.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/cadence.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hr.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/time.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/dist.png" id="8"]
+
+[node name="Hud" type="PanelContainer"]
+script = ExtResource("1")
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 36
+
+[node name="Speed" parent="Row" instance=ExtResource("2")]
+layout_mode = 2
+caption = "PRĘDKOŚĆ"
+icon = ExtResource("3")
+icon_color = Color(0.4, 0.8, 1, 1.0)
+
+[node name="Power" parent="Row" instance=ExtResource("2")]
+layout_mode = 2
+caption = "MOC"
+icon = ExtResource("4")
+icon_color = Color(1, 0.8, 0.2, 1.0)
+
+[node name="Cad" parent="Row" instance=ExtResource("2")]
+layout_mode = 2
+caption = "KADENCJA"
+icon = ExtResource("5")
+icon_color = Color(0.24, 0.86, 0.52, 1.0)
+
+[node name="Hr" parent="Row" instance=ExtResource("2")]
+layout_mode = 2
+caption = "TĘTNO"
+icon = ExtResource("6")
+icon_color = Color(1, 0.35, 0.37, 1.0)
+
+[node name="Time" parent="Row" instance=ExtResource("2")]
+layout_mode = 2
+caption = "CZAS"
+icon = ExtResource("7")
+icon_color = Color(0.95, 0.96, 1, 1.0)
+
+[node name="Dist" parent="Row" instance=ExtResource("2")]
+layout_mode = 2
+caption = "DYSTANS"
+icon = ExtResource("8")
+icon_color = Color(0.7, 0.6, 1, 1.0)

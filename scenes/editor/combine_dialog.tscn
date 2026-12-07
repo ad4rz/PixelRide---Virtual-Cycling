@@ -1,0 +1,80 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/editor/combine_dialog.gd" id="1"]
+
+[node name="CombineDialog" type="ConfirmationDialog"]
+title = "Połącz treningi"
+size = Vector2i(980, 560)
+script = ExtResource("1")
+
+[node name="Box" type="VBoxContainer" parent="."]
+theme_override_constants/separation = 8
+
+[node name="NameEdit" type="LineEdit" parent="Box"]
+layout_mode = 2
+placeholder_text = "Nazwa nowego treningu"
+unique_name_in_owner = true
+
+[node name="Cols" type="HBoxContainer" parent="Box"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="SrcBox" type="VBoxContainer" parent="Box/Cols"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="L1" type="Label" parent="Box/Cols/SrcBox"]
+layout_mode = 2
+text = "Zapisane treningi (dwuklik = dodaj)"
+
+[node name="SrcList" type="ItemList" parent="Box/Cols/SrcBox"]
+layout_mode = 2
+size_flags_vertical = 3
+unique_name_in_owner = true
+
+[node name="Mid" type="VBoxContainer" parent="Box/Cols"]
+layout_mode = 2
+alignment = 1
+
+[node name="AddBtn" type="Button" parent="Box/Cols/Mid"]
+layout_mode = 2
+text = "Dodaj >"
+custom_minimum_size = Vector2(0, 44)
+unique_name_in_owner = true
+
+[node name="UpBtn" type="Button" parent="Box/Cols/Mid"]
+layout_mode = 2
+text = "Wyżej"
+custom_minimum_size = Vector2(0, 44)
+unique_name_in_owner = true
+
+[node name="DownBtn" type="Button" parent="Box/Cols/Mid"]
+layout_mode = 2
+text = "Niżej"
+custom_minimum_size = Vector2(0, 44)
+unique_name_in_owner = true
+
+[node name="RemoveBtn" type="Button" parent="Box/Cols/Mid"]
+layout_mode = 2
+text = "Usuń"
+custom_minimum_size = Vector2(0, 44)
+unique_name_in_owner = true
+
+[node name="DstBox" type="VBoxContainer" parent="Box/Cols"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="L2" type="Label" parent="Box/Cols/DstBox"]
+layout_mode = 2
+text = "Kolejność w nowym treningu"
+
+[node name="DstList" type="ItemList" parent="Box/Cols/DstBox"]
+layout_mode = 2
+size_flags_vertical = 3
+unique_name_in_owner = true
+
+[node name="SumLabel" type="Label" parent="Box"]
+layout_mode = 2
+text = ""
+unique_name_in_owner = true

@@ -1,0 +1,78 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/editor/block_row.gd" id="1"]
+
+[node name="BlockRow" type="PanelContainer"]
+script = ExtResource("1")
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="IndexLabel" type="Label" parent="Row"]
+layout_mode = 2
+text = "1"
+custom_minimum_size = Vector2(30, 0)
+unique_name_in_owner = true
+
+[node name="TypeOpt" type="OptionButton" parent="Row"]
+layout_mode = 2
+custom_minimum_size = Vector2(150, 0)
+unique_name_in_owner = true
+
+[node name="MinSpin" type="SpinBox" parent="Row"]
+layout_mode = 2
+max_value = 999.0
+suffix = " min"
+unique_name_in_owner = true
+
+[node name="SecSpin" type="SpinBox" parent="Row"]
+layout_mode = 2
+max_value = 59.0
+step = 5.0
+suffix = " s"
+unique_name_in_owner = true
+
+[node name="ModeOpt" type="OptionButton" parent="Row"]
+layout_mode = 2
+custom_minimum_size = Vector2(110, 0)
+unique_name_in_owner = true
+
+[node name="ValueSpin" type="SpinBox" parent="Row"]
+layout_mode = 2
+max_value = 2000.0
+step = 5.0
+suffix = " W"
+unique_name_in_owner = true
+
+[node name="WattsLabel" type="Label" parent="Row"]
+layout_mode = 2
+text = ""
+custom_minimum_size = Vector2(90, 0)
+theme_override_colors/font_color = Color(0.54, 0.58, 0.72, 1.0)
+size_flags_horizontal = 3
+unique_name_in_owner = true
+
+[node name="UpBtn" type="Button" parent="Row"]
+layout_mode = 2
+text = "^"
+custom_minimum_size = Vector2(40, 36)
+unique_name_in_owner = true
+
+[node name="DownBtn" type="Button" parent="Row"]
+layout_mode = 2
+text = "v"
+custom_minimum_size = Vector2(40, 36)
+unique_name_in_owner = true
+
+[node name="CopyBtn" type="Button" parent="Row"]
+layout_mode = 2
+text = "Kopiuj"
+custom_minimum_size = Vector2(80, 36)
+unique_name_in_owner = true
+
+[node name="DelBtn" type="Button" parent="Row"]
+layout_mode = 2
+text = "Usuń"
+custom_minimum_size = Vector2(70, 36)
+unique_name_in_owner = true

@@ -8,21 +8,38 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
-config/name="PixelRide"
-config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/name="Pixel Ride"
+config/description="Prosta gra/aplikacja do jazdy na trenazerze (BLE/FTMS, ERG, edytor treningow)"
+run/main_scene="res://scenes/menu/menu.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+Settings="*res://scripts/data/settings.gd"
+Storage="*res://scripts/data/storage.gd"
+App="*res://scripts/data/app.gd"
+Audio="*res://scenes/audio/audio.tscn"
+Trainer="*res://scripts/trainer/trainer_hub.gd"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
-[physics]
+[gui]
 
-3d/physics_engine="Jolt Physics"
+theme/custom="res://assets/ui/theme.tres"
 
 [rendering]
 
-rendering_device/driver.windows="d3d12"
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.07, 0.08, 0.12, 1)
